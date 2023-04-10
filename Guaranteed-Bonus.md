@@ -41,7 +41,7 @@ Crate:
       Chance: 1
       BonusChance: 50
 ```
-When player open the crate for 99 times in total. The count reset to 0 and open the special crate. It contains `&eExtreme Sword` and `&eExtreme Helmet`.
+When player open the crate for 99 times in total, the count reset to 0 and open the special crate, which contains `&eExtreme Sword` and `&eExtreme Helmet`.
 
 # Placeholders
 ```
@@ -49,6 +49,6 @@ Guaranteed-Bonus:
   Times: 99
 
 %crazycrates_<crate>_guaranteed_bonus_times% : 99
-%crazycrates_<crate>_guaranteed_bonus_times_now%: 5
+%crazycrates_<crate>_guaranteed_bonus_times_now% : 5
 %crazycrates_<crate>_guaranteed_bonus_times_last% : 94
 ```
