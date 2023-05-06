@@ -6,13 +6,13 @@ For example, open the crate 99 times in total to get a rare S-level equipment. Y
 # How to Configurate GB?
 Add the below lines to the top of config, above `Crate:`
 ```
-Guaranteed-Bonus:
+GuaranteedBonus:
   # the `specific count` to open the special crate
   Times: 99
 ```
 Then add `BonusChance` to the prize which you want it appear in the special crate. For example
 ```
-Guaranteed-Bonus:
+GuaranteedBonus:
   # the `specific count` to open the special crate
   Times: 99
 Crate:
@@ -45,7 +45,7 @@ When player open the crate for 99 times in total, the count reset to 0 and open 
 
 # Placeholders
 ```
-Guaranteed-Bonus:
+GuaranteedBonus:
   Times: 99
 
 %crazycrates_<crate>_guaranteed_bonus_times% : 99
